@@ -82,6 +82,7 @@ export default function PokedexListScreen() {
 	const [saving, setSaving] = useState(false);
 	const validGameId = GAME_IDS.find((gameId) => gameId === activeGame) ?? 'soulsilver';
 	const game = GAMES[validGameId];
+	const pairedGame = game.pairedGameId ? GAMES[game.pairedGameId] : undefined;
 	const regionalKeys = getRegionalDexKeys(game);
 
 	const roster = useMemo(() => {
@@ -264,7 +265,7 @@ export default function PokedexListScreen() {
 		const localDexEntry = getPrimaryRegionalDexEntry(item.localDexNumbers, regionalKeys);
 		const localDexKey = localDexEntry?.key;
 		const localDexNumber = localDexEntry ? localDexEntry.number : item.nationalNo;
-		const isExclusive = mode === 'local' && game.exclusivePokemonIds.includes(item.id);
+		const isExclusive = mode === 'local' && Boolean(pairedGame?.exclusivePokemonIds.includes(item.id));
 		const sprite = SPRITE_BY_ID.get(item.id);
 
 		return (

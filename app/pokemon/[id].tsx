@@ -5,7 +5,15 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { router, useLocalSearchParams } from 'expo-router';
 
 import pokemonData from '../../assets/data/pokemon.json';
-import { GAMES, GAME_IDS, getRegionalDexKeys, type GameId, type RegionalDexKey } from '../../constants/games';
+import {
+	GAMES,
+	GAME_IDS,
+	formatLocalDexNumber,
+	getPrimaryRegionalDexEntry,
+	getRegionalDexKeys,
+	type GameId,
+	type RegionalDexKey,
+} from '../../constants/games';
 import { useAppContext } from '../../context/AppContext';
 import { TypeMatchupCard, type PokemonType, type TypeSelection } from '../tools/type-matchup';
 import { MoveModal } from '../../src/components/move-modal';
@@ -568,12 +576,32 @@ export default function PokemonDetailScreen() {
 				.filter((entry): entry is PokemonRecord => entry !== undefined);
 		}
 		if (listMode !== 'local') return POKEMON_RECORDS;
-		
+
+		const gameDexKeys: readonly RegionalDexKey[] = game.additionalRegionalDexKeys
+			? [game.regionalDexKey, ...game.additionalRegionalDexKeys]
+			: [game.regionalDexKey];
+
+		if (gameDexKeys.includes(activeListRegion as RegionalDexKey)) {
+			return POKEMON_RECORDS
+				.map((entry) => {
+					const zoneIndex = gameDexKeys.findIndex((key) => entry.localDexNumbers[key] !== undefined);
+					if (zoneIndex < 0) return null;
+					return {
+						entry,
+						zoneIndex,
+						sortNum: entry.localDexNumbers[gameDexKeys[zoneIndex]],
+					};
+				})
+				.filter((item): item is { entry: PokemonRecord; zoneIndex: number; sortNum: number } => item !== null)
+				.sort((a, b) => a.zoneIndex - b.zoneIndex || a.sortNum - b.sortNum)
+				.map((item) => item.entry);
+		}
+
 		// Extract and filter efficiently
 		return POKEMON_RECORDS
 			.filter((entry) => entry.localDexNumbers[activeListRegion] !== undefined)
 			.sort((a, b) => a.localDexNumbers[activeListRegion] - b.localDexNumbers[activeListRegion]);
-	}, [listMode, activeListRegion, favoritesMap, game.versionGroupEngineKey]);
+	}, [listMode, activeListRegion, favoritesMap, game.versionGroupEngineKey, game.regionalDexKey, game.additionalRegionalDexKeys]);
 	const navigationIndex = pokemon ? navigationRoster.findIndex((entry) => entry.id === pokemon.id) : -1;
 	const previousPokemon = navigationIndex > 0 ? navigationRoster[navigationIndex - 1] : undefined;
 	const nextPokemon = navigationIndex >= 0 ? navigationRoster[navigationIndex + 1] : undefined;
@@ -625,12 +653,18 @@ export default function PokemonDetailScreen() {
 			: undefined;
 
 	const navigateToPokemon = (targetId: number) => {
+		const targetPokemon = POKEMON_BY_ID.get(targetId);
+		const targetRegionKey = listMode === 'local'
+			? (targetPokemon && activeGameDexKeys.includes(activeListRegion as RegionalDexKey)
+				? getPrimaryRegionalDexEntry(targetPokemon.localDexNumbers, activeGameDexKeys)?.key ?? activeListRegion
+				: activeListRegion)
+			: '';
 		router.push({
 			pathname: '/pokemon/[id]',
 			params: {
 				id: String(targetId),
 				listMode,
-				regionKey: listMode === 'local' ? activeListRegion : '',
+				regionKey: targetRegionKey,
 			},
 		});
 	};
@@ -694,7 +728,7 @@ export default function PokemonDetailScreen() {
 						</View>
 						{selectedDexEntry && (
 							<Text style={[styles.regionNumber, { color: theme.textSecondary }]}>
-								Gen {selectedDexEntry.generation} · {titleCase(selectedDexEntry.key)} #{String(selectedDexEntry.number).padStart(3, '0')}
+								Gen {selectedDexEntry.generation} · {titleCase(selectedDexEntry.key)} #{formatLocalDexNumber(selectedDexEntry.key, selectedDexEntry.number)}
 							</Text>
 						)}
 						<View style={styles.typeRow}>

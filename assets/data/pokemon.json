@@ -272,16 +272,7 @@
       "x-y",
       "yellow"
     ],
-    "locations": [
-      {
-        "locationAreaId": 1327,
-        "locationArea": "friend-safari-grass",
-        "versions": [
-          "x",
-          "y"
-        ]
-      }
-    ]
+    "locations": []
   },
   {
     "id": 3,
@@ -696,16 +687,7 @@
       "x-y",
       "yellow"
     ],
-    "locations": [
-      {
-        "locationAreaId": 1323,
-        "locationArea": "friend-safari-fire",
-        "versions": [
-          "x",
-          "y"
-        ]
-      }
-    ]
+    "locations": []
   },
   {
     "id": 6,
@@ -1357,16 +1339,7 @@
       "x-y",
       "yellow"
     ],
-    "locations": [
-      {
-        "locationAreaId": 1325,
-        "locationArea": "friend-safari-water",
-        "versions": [
-          "x",
-          "y"
-        ]
-      }
-    ]
+    "locations": []
   },
   {
     "id": 9,
@@ -2567,14 +2540,6 @@
         ]
       },
       {
-        "locationAreaId": 1334,
-        "locationArea": "friend-safari-bug",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1359,
         "locationArea": "pinwheel-forest-hidden-grotto-inner-area",
         "versions": [
@@ -3204,14 +3169,6 @@
         "locationArea": "azalea-town-area",
         "versions": [
           "silver"
-        ]
-      },
-      {
-        "locationAreaId": 1328,
-        "locationArea": "friend-safari-poison",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -3996,14 +3953,6 @@
         "versions": [
           "heartgold",
           "soulsilver"
-        ]
-      },
-      {
-        "locationAreaId": 1326,
-        "locationArea": "friend-safari-flying",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -6617,14 +6566,6 @@
           "moon",
           "sun"
         ]
-      },
-      {
-        "locationAreaId": 1326,
-        "locationArea": "friend-safari-flying",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -7978,14 +7919,6 @@
         ]
       },
       {
-        "locationAreaId": 1329,
-        "locationArea": "friend-safari-electric",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1664,
         "locationArea": "saffron-city-magnet-train-station",
         "versions": [
@@ -8497,14 +8430,6 @@
         "versions": [
           "silver",
           "soulsilver"
-        ]
-      },
-      {
-        "locationAreaId": 1330,
-        "locationArea": "friend-safari-ground",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -10526,14 +10451,6 @@
         ]
       },
       {
-        "locationAreaId": 1339,
-        "locationArea": "friend-safari-fairy",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1355,
         "locationArea": "giant-chasm-hidden-grotto",
         "versions": [
@@ -11165,14 +11082,6 @@
           "white",
           "white-2"
         ]
-      },
-      {
-        "locationAreaId": 1323,
-        "locationArea": "friend-safari-fire",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -11526,14 +11435,6 @@
           "sun",
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1339,
-        "locationArea": "friend-safari-fairy",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -15216,14 +15117,6 @@
           "heartgold",
           "soulsilver"
         ]
-      },
-      {
-        "locationAreaId": 1327,
-        "locationArea": "friend-safari-grass",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -15591,14 +15484,6 @@
         "versions": [
           "heartgold",
           "soulsilver"
-        ]
-      },
-      {
-        "locationAreaId": 1328,
-        "locationArea": "friend-safari-poison",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -16049,14 +15934,6 @@
           "sun",
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1334,
-        "locationArea": "friend-safari-bug",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -16814,22 +16691,6 @@
           "alpha-sapphire",
           "omega-ruby"
         ]
-      },
-      {
-        "locationAreaId": 1328,
-        "locationArea": "friend-safari-poison",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1334,
-        "locationArea": "friend-safari-bug",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -17223,14 +17084,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1330,
-        "locationArea": "friend-safari-ground",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -19732,14 +19585,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1324,
-        "locationArea": "friend-safari-fighting",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -20218,14 +20063,6 @@
           "sun",
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1323,
-        "locationArea": "friend-safari-fire",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -22148,14 +21985,6 @@
         ]
       },
       {
-        "locationAreaId": 1325,
-        "locationArea": "friend-safari-water",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1358,
         "locationArea": "pinwheel-forest-hidden-grotto-outer-area",
         "versions": [
@@ -22756,14 +22585,6 @@
           "heartgold",
           "silver",
           "soulsilver"
-        ]
-      },
-      {
-        "locationAreaId": 1331,
-        "locationArea": "friend-safari-psychic",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -24136,14 +23957,6 @@
         "locationArea": "kanto-underground-path-area",
         "versions": [
           "yellow"
-        ]
-      },
-      {
-        "locationAreaId": 1324,
-        "locationArea": "friend-safari-fighting",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -29434,14 +29247,6 @@
           "heartgold",
           "soulsilver"
         ]
-      },
-      {
-        "locationAreaId": 1323,
-        "locationArea": "friend-safari-fire",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -31414,14 +31219,6 @@
           "heartgold",
           "soulsilver"
         ]
-      },
-      {
-        "locationAreaId": 1338,
-        "locationArea": "friend-safari-steel",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -31625,14 +31422,6 @@
         "versions": [
           "heartgold",
           "soulsilver"
-        ]
-      },
-      {
-        "locationAreaId": 1326,
-        "locationArea": "friend-safari-flying",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -31931,14 +31720,6 @@
         "versions": [
           "heartgold",
           "soulsilver"
-        ]
-      },
-      {
-        "locationAreaId": 1326,
-        "locationArea": "friend-safari-flying",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -32729,14 +32510,6 @@
         "versions": [
           "yellow"
         ]
-      },
-      {
-        "locationAreaId": 1333,
-        "locationArea": "friend-safari-ice",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -33298,14 +33071,6 @@
         "locationArea": "cinnabar-island-cinnabar-lab",
         "versions": [
           "yellow"
-        ]
-      },
-      {
-        "locationAreaId": 1328,
-        "locationArea": "friend-safari-poison",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -33961,14 +33726,6 @@
         "locationAreaId": 719,
         "locationArea": "kalos-route-8-area",
         "versions": [
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1333,
-        "locationArea": "friend-safari-ice",
-        "versions": [
-          "x",
           "y"
         ]
       }
@@ -36006,14 +35763,6 @@
           "alpha-sapphire",
           "omega-ruby"
         ]
-      },
-      {
-        "locationAreaId": 1332,
-        "locationArea": "friend-safari-rock",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -36218,14 +35967,6 @@
           "sun",
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1331,
-        "locationArea": "friend-safari-psychic",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -37063,14 +36804,6 @@
         "versions": [
           "heartgold",
           "soulsilver"
-        ]
-      },
-      {
-        "locationAreaId": 1325,
-        "locationArea": "friend-safari-water",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -38025,14 +37758,6 @@
           "omega-ruby",
           "ruby",
           "sapphire"
-        ]
-      },
-      {
-        "locationAreaId": 1329,
-        "locationArea": "friend-safari-electric",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -39226,14 +38951,6 @@
         "locationArea": "heahea-beach-area",
         "versions": [
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1330,
-        "locationArea": "friend-safari-ground",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -40802,14 +40519,6 @@
         "versions": [
           "yellow"
         ]
-      },
-      {
-        "locationAreaId": 1332,
-        "locationArea": "friend-safari-rock",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -41334,14 +41043,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1322,
-        "locationArea": "friend-safari-normal",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -41689,14 +41390,6 @@
         "versions": [
           "alpha-sapphire",
           "omega-ruby"
-        ]
-      },
-      {
-        "locationAreaId": 1327,
-        "locationArea": "friend-safari-grass",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -46464,14 +46157,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1329,
-        "locationArea": "friend-safari-electric",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -46691,14 +46376,6 @@
           "sun",
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1323,
-        "locationArea": "friend-safari-fire",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -46988,14 +46665,6 @@
           "blue",
           "leafgreen",
           "yellow"
-        ]
-      },
-      {
-        "locationAreaId": 1334,
-        "locationArea": "friend-safari-bug",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -51169,14 +50838,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1325,
-        "locationArea": "friend-safari-water",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -51398,14 +51059,6 @@
           "sun",
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1333,
-        "locationArea": "friend-safari-ice",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -51759,14 +51412,6 @@
         "versions": [
           "alpha-sapphire",
           "omega-ruby"
-        ]
-      },
-      {
-        "locationAreaId": 1322,
-        "locationArea": "friend-safari-normal",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -52438,14 +52083,6 @@
           "heartgold",
           "silver",
           "soulsilver"
-        ]
-      },
-      {
-        "locationAreaId": 1322,
-        "locationArea": "friend-safari-normal",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -55399,14 +55036,6 @@
           "moon",
           "sun"
         ]
-      },
-      {
-        "locationAreaId": 1335,
-        "locationArea": "friend-safari-dragon",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -58063,14 +57692,6 @@
         ]
       },
       {
-        "locationAreaId": 1326,
-        "locationArea": "friend-safari-flying",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1363,
         "locationArea": "safari-zone-gate-area",
         "versions": [
@@ -58907,14 +58528,6 @@
         "versions": [
           "moon",
           "sun"
-        ]
-      },
-      {
-        "locationAreaId": 1334,
-        "locationArea": "friend-safari-bug",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -59841,14 +59454,6 @@
           "sun",
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1328,
-        "locationArea": "friend-safari-poison",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -61259,14 +60864,6 @@
           "heartgold",
           "soulsilver"
         ]
-      },
-      {
-        "locationAreaId": 1339,
-        "locationArea": "friend-safari-fairy",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -61785,14 +61382,6 @@
         "versions": [
           "alpha-sapphire",
           "omega-ruby"
-        ]
-      },
-      {
-        "locationAreaId": 1331,
-        "locationArea": "friend-safari-psychic",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -63094,14 +62683,6 @@
       {
         "locationAreaId": 733,
         "locationArea": "kalos-route-22-area",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1325,
-        "locationArea": "friend-safari-water",
         "versions": [
           "x",
           "y"
@@ -64469,14 +64050,6 @@
         ]
       },
       {
-        "locationAreaId": 1322,
-        "locationArea": "friend-safari-normal",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1362,
         "locationArea": "floaroma-meadow-area",
         "versions": [
@@ -64699,14 +64272,6 @@
         "versions": [
           "alpha-sapphire",
           "omega-ruby"
-        ]
-      },
-      {
-        "locationAreaId": 1327,
-        "locationArea": "friend-safari-grass",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -65331,14 +64896,6 @@
           "heartgold",
           "soulsilver"
         ]
-      },
-      {
-        "locationAreaId": 1330,
-        "locationArea": "friend-safari-ground",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -65742,14 +65299,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1325,
-        "locationArea": "friend-safari-water",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -67415,14 +66964,6 @@
         "versions": [
           "crystal"
         ]
-      },
-      {
-        "locationAreaId": 1331,
-        "locationArea": "friend-safari-psychic",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -67613,14 +67154,6 @@
         "versions": [
           "alpha-sapphire",
           "omega-ruby"
-        ]
-      },
-      {
-        "locationAreaId": 1331,
-        "locationArea": "friend-safari-psychic",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -68271,14 +67804,6 @@
           "alpha-sapphire",
           "omega-ruby"
         ]
-      },
-      {
-        "locationAreaId": 1338,
-        "locationArea": "friend-safari-steel",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -68572,14 +68097,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1322,
-        "locationArea": "friend-safari-normal",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -69321,14 +68838,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1339,
-        "locationArea": "friend-safari-fairy",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -70151,14 +69660,6 @@
           "heartgold",
           "soulsilver"
         ]
-      },
-      {
-        "locationAreaId": 1332,
-        "locationArea": "friend-safari-rock",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -70672,14 +70173,6 @@
         ]
       },
       {
-        "locationAreaId": 1334,
-        "locationArea": "friend-safari-bug",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1354,
         "locationArea": "lostlorn-forest-hidden-grotto",
         "versions": [
@@ -71058,22 +70551,6 @@
         ]
       },
       {
-        "locationAreaId": 1333,
-        "locationArea": "friend-safari-ice",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1337,
-        "locationArea": "friend-safari-dark",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1355,
         "locationArea": "giant-chasm-hidden-grotto",
         "versions": [
@@ -71276,14 +70753,6 @@
         "versions": [
           "firered",
           "leafgreen"
-        ]
-      },
-      {
-        "locationAreaId": 1322,
-        "locationArea": "friend-safari-normal",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -71765,14 +71234,6 @@
           "heartgold",
           "soulsilver"
         ]
-      },
-      {
-        "locationAreaId": 1323,
-        "locationArea": "friend-safari-fire",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -71907,14 +71368,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1332,
-        "locationArea": "friend-safari-rock",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -72310,14 +71763,6 @@
           "x",
           "y"
         ]
-      },
-      {
-        "locationAreaId": 1333,
-        "locationArea": "friend-safari-ice",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -72639,14 +72084,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1332,
-        "locationArea": "friend-safari-rock",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -73288,14 +72725,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1325,
-        "locationArea": "friend-safari-water",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -73513,14 +72942,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1333,
-        "locationArea": "friend-safari-ice",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -73913,14 +73334,6 @@
         "versions": [
           "moon",
           "sun"
-        ]
-      },
-      {
-        "locationAreaId": 1338,
-        "locationArea": "friend-safari-steel",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -74555,14 +73968,6 @@
         "versions": [
           "firered",
           "leafgreen"
-        ]
-      },
-      {
-        "locationAreaId": 1330,
-        "locationArea": "friend-safari-ground",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -75246,14 +74651,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1322,
-        "locationArea": "friend-safari-normal",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -75440,14 +74837,6 @@
           "heartgold",
           "silver",
           "soulsilver"
-        ]
-      },
-      {
-        "locationAreaId": 1324,
-        "locationArea": "friend-safari-fighting",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -77161,14 +76550,6 @@
         "locationAreaId": 758,
         "locationArea": "terminus-cave-zygardes-chamber",
         "versions": [
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1332,
-        "locationArea": "friend-safari-rock",
-        "versions": [
-          "x",
           "y"
         ]
       }
@@ -78957,14 +78338,6 @@
         "versions": [
           "x"
         ]
-      },
-      {
-        "locationAreaId": 1337,
-        "locationArea": "friend-safari-dark",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -80731,14 +80104,6 @@
           "heartgold",
           "soulsilver"
         ]
-      },
-      {
-        "locationAreaId": 1334,
-        "locationArea": "friend-safari-bug",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -81032,14 +80397,6 @@
           "emerald",
           "ruby",
           "sapphire"
-        ]
-      },
-      {
-        "locationAreaId": 1328,
-        "locationArea": "friend-safari-poison",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -82045,14 +81402,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1337,
-        "locationArea": "friend-safari-dark",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -84312,14 +83661,6 @@
         "versions": [
           "platinum"
         ]
-      },
-      {
-        "locationAreaId": 1339,
-        "locationArea": "friend-safari-fairy",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -84788,14 +84129,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1334,
-        "locationArea": "friend-safari-bug",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -85072,14 +84405,6 @@
         "versions": [
           "heartgold",
           "soulsilver"
-        ]
-      },
-      {
-        "locationAreaId": 1324,
-        "locationArea": "friend-safari-fighting",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -85585,14 +84910,6 @@
       {
         "locationAreaId": 717,
         "locationArea": "kalos-route-6-area",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1330,
-        "locationArea": "friend-safari-ground",
         "versions": [
           "x",
           "y"
@@ -86258,14 +85575,6 @@
         "locationArea": "desert-underpass-area",
         "versions": [
           "emerald"
-        ]
-      },
-      {
-        "locationAreaId": 1322,
-        "locationArea": "friend-safari-normal",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -87041,14 +86350,6 @@
         ]
       },
       {
-        "locationAreaId": 1324,
-        "locationArea": "friend-safari-fighting",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1358,
         "locationArea": "pinwheel-forest-hidden-grotto-outer-area",
         "versions": [
@@ -87701,14 +87002,6 @@
         ]
       },
       {
-        "locationAreaId": 1332,
-        "locationArea": "friend-safari-rock",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1345,
         "locationArea": "unova-route-6-hidden-grotto-mistralton-cave",
         "versions": [
@@ -88280,14 +87573,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1337,
-        "locationArea": "friend-safari-dark",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -88550,22 +87835,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1338,
-        "locationArea": "friend-safari-steel",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1339,
-        "locationArea": "friend-safari-fairy",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -89493,14 +88762,6 @@
           "heartgold",
           "soulsilver"
         ]
-      },
-      {
-        "locationAreaId": 1324,
-        "locationArea": "friend-safari-fighting",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -90114,14 +89375,6 @@
         "locationArea": "alola-route-12-area",
         "versions": [
           "ultra-moon"
-        ]
-      },
-      {
-        "locationAreaId": 1329,
-        "locationArea": "friend-safari-electric",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -90787,14 +90040,6 @@
         ]
       },
       {
-        "locationAreaId": 1334,
-        "locationArea": "friend-safari-bug",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1483,
         "locationArea": "kalos-berry-fields-area",
         "versions": [
@@ -90911,14 +90156,6 @@
         "versions": [
           "heartgold",
           "soulsilver"
-        ]
-      },
-      {
-        "locationAreaId": 1334,
-        "locationArea": "friend-safari-bug",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -91525,16 +90762,7 @@
       "ultra-sun-ultra-moon",
       "x-y"
     ],
-    "locations": [
-      {
-        "locationAreaId": 1328,
-        "locationArea": "friend-safari-poison",
-        "versions": [
-          "x",
-          "y"
-        ]
-      }
-    ]
+    "locations": []
   },
   {
     "id": 318,
@@ -93207,14 +92435,6 @@
           "alpha-sapphire",
           "omega-ruby"
         ]
-      },
-      {
-        "locationAreaId": 1330,
-        "locationArea": "friend-safari-ground",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -93799,14 +93019,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1331,
-        "locationArea": "friend-safari-psychic",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -94206,14 +93418,6 @@
           "sun",
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1330,
-        "locationArea": "friend-safari-ground",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -94686,14 +93890,6 @@
         "versions": [
           "heartgold",
           "soulsilver"
-        ]
-      },
-      {
-        "locationAreaId": 1337,
-        "locationArea": "friend-safari-dark",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -95374,14 +94570,6 @@
         "versions": [
           "heartgold",
           "soulsilver"
-        ]
-      },
-      {
-        "locationAreaId": 1328,
-        "locationArea": "friend-safari-poison",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -97369,14 +96557,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1337,
-        "locationArea": "friend-safari-dark",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -98880,14 +98060,6 @@
           "alpha-sapphire",
           "omega-ruby"
         ]
-      },
-      {
-        "locationAreaId": 1322,
-        "locationArea": "friend-safari-normal",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -99107,14 +98279,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1336,
-        "locationArea": "friend-safari-ghost",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -99822,14 +98986,6 @@
           "heartgold",
           "soulsilver"
         ]
-      },
-      {
-        "locationAreaId": 1336,
-        "locationArea": "friend-safari-ghost",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -99988,14 +99144,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1326,
-        "locationArea": "friend-safari-flying",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -100777,14 +99925,6 @@
         ]
       },
       {
-        "locationAreaId": 1337,
-        "locationArea": "friend-safari-dark",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1352,
         "locationArea": "unova-route-23-hidden-grotto",
         "versions": [
@@ -101139,14 +100279,6 @@
           "ruby",
           "sapphire"
         ]
-      },
-      {
-        "locationAreaId": 1333,
-        "locationArea": "friend-safari-ice",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -101487,14 +100619,6 @@
           "omega-ruby",
           "ruby",
           "sapphire"
-        ]
-      },
-      {
-        "locationAreaId": 1333,
-        "locationArea": "friend-safari-ice",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -102981,14 +102105,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1335,
-        "locationArea": "friend-safari-dragon",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -103451,14 +102567,6 @@
         "versions": [
           "moon",
           "sun"
-        ]
-      },
-      {
-        "locationAreaId": 1338,
-        "locationArea": "friend-safari-steel",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -106879,14 +105987,6 @@
         ]
       },
       {
-        "locationAreaId": 1325,
-        "locationArea": "friend-safari-water",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1342,
         "locationArea": "unova-route-3-hidden-grotto-pond",
         "versions": [
@@ -107771,14 +106871,6 @@
         "versions": [
           "moon",
           "sun"
-        ]
-      },
-      {
-        "locationAreaId": 1329,
-        "locationArea": "friend-safari-electric",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -109666,14 +108758,6 @@
         ]
       },
       {
-        "locationAreaId": 1334,
-        "locationArea": "friend-safari-bug",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1354,
         "locationArea": "lostlorn-forest-hidden-grotto",
         "versions": [
@@ -109932,14 +109016,6 @@
         "versions": [
           "heartgold",
           "soulsilver"
-        ]
-      },
-      {
-        "locationAreaId": 1329,
-        "locationArea": "friend-safari-electric",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -110681,14 +109757,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1325,
-        "locationArea": "friend-safari-water",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -111539,14 +110607,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1330,
-        "locationArea": "friend-safari-ground",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -111984,14 +111044,6 @@
         "versions": [
           "moon",
           "sun"
-        ]
-      },
-      {
-        "locationAreaId": 1336,
-        "locationArea": "friend-safari-ghost",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -114503,14 +113555,6 @@
           "heartgold",
           "soulsilver"
         ]
-      },
-      {
-        "locationAreaId": 1338,
-        "locationArea": "friend-safari-steel",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -115483,14 +114527,6 @@
           "alpha-sapphire",
           "omega-ruby"
         ]
-      },
-      {
-        "locationAreaId": 1336,
-        "locationArea": "friend-safari-ghost",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -115805,14 +114841,6 @@
           "sun",
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1335,
-        "locationArea": "friend-safari-dragon",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -116418,14 +115446,6 @@
           "sun",
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1324,
-        "locationArea": "friend-safari-fighting",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -117291,14 +116311,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1328,
-        "locationArea": "friend-safari-poison",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -117661,14 +116673,6 @@
         "versions": [
           "black-2",
           "white-2"
-        ]
-      },
-      {
-        "locationAreaId": 1328,
-        "locationArea": "friend-safari-poison",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -118807,14 +117811,6 @@
       {
         "locationAreaId": 728,
         "locationArea": "kalos-route-17-area",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1333,
-        "locationArea": "friend-safari-ice",
         "versions": [
           "x",
           "y"
@@ -124201,14 +123197,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1322,
-        "locationArea": "friend-safari-normal",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -124840,14 +123828,6 @@
         ]
       },
       {
-        "locationAreaId": 1337,
-        "locationArea": "friend-safari-dark",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1343,
         "locationArea": "unova-route-5-hidden-grotto",
         "versions": [
@@ -124981,14 +123961,6 @@
       {
         "locationAreaId": 734,
         "locationArea": "santalune-forest-area",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1327,
-        "locationArea": "friend-safari-grass",
         "versions": [
           "x",
           "y"
@@ -125200,14 +124172,6 @@
           "x",
           "y"
         ]
-      },
-      {
-        "locationAreaId": 1323,
-        "locationArea": "friend-safari-fire",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -125411,14 +124375,6 @@
       {
         "locationAreaId": 734,
         "locationArea": "santalune-forest-area",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1325,
-        "locationArea": "friend-safari-water",
         "versions": [
           "x",
           "y"
@@ -125633,14 +124589,6 @@
         "versions": [
           "alpha-sapphire",
           "omega-ruby"
-        ]
-      },
-      {
-        "locationAreaId": 1331,
-        "locationArea": "friend-safari-psychic",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -126100,14 +125048,6 @@
           "black-2",
           "white-2"
         ]
-      },
-      {
-        "locationAreaId": 1326,
-        "locationArea": "friend-safari-flying",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -126519,14 +125459,6 @@
         "versions": [
           "alpha-sapphire",
           "omega-ruby"
-        ]
-      },
-      {
-        "locationAreaId": 1329,
-        "locationArea": "friend-safari-electric",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -127313,14 +126245,6 @@
           "alpha-sapphire",
           "omega-ruby"
         ]
-      },
-      {
-        "locationAreaId": 1332,
-        "locationArea": "friend-safari-rock",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -127904,14 +126828,6 @@
       {
         "locationAreaId": 738,
         "locationArea": "reflection-cave-unknown-area-305",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1326,
-        "locationArea": "friend-safari-flying",
         "versions": [
           "x",
           "y"
@@ -128696,14 +127612,6 @@
           "alpha-sapphire",
           "omega-ruby"
         ]
-      },
-      {
-        "locationAreaId": 1338,
-        "locationArea": "friend-safari-steel",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -129218,14 +128126,6 @@
         "versions": [
           "alpha-sapphire",
           "omega-ruby"
-        ]
-      },
-      {
-        "locationAreaId": 1322,
-        "locationArea": "friend-safari-normal",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -129896,14 +128796,6 @@
           "white",
           "white-2"
         ]
-      },
-      {
-        "locationAreaId": 1330,
-        "locationArea": "friend-safari-ground",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -130162,14 +129054,6 @@
         "versions": [
           "y"
         ]
-      },
-      {
-        "locationAreaId": 1324,
-        "locationArea": "friend-safari-fighting",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -130302,14 +129186,6 @@
         "locationArea": "kalos-route-11-area",
         "versions": [
           "x"
-        ]
-      },
-      {
-        "locationAreaId": 1324,
-        "locationArea": "friend-safari-fighting",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -130571,14 +129447,6 @@
           "black-2",
           "white",
           "white-2"
-        ]
-      },
-      {
-        "locationAreaId": 1327,
-        "locationArea": "friend-safari-grass",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -130986,14 +129854,6 @@
         "versions": [
           "black-2",
           "white-2"
-        ]
-      },
-      {
-        "locationAreaId": 1328,
-        "locationArea": "friend-safari-poison",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -131729,14 +130589,6 @@
         "versions": [
           "alpha-sapphire",
           "omega-ruby"
-        ]
-      },
-      {
-        "locationAreaId": 1327,
-        "locationArea": "friend-safari-grass",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -132621,14 +131473,6 @@
           "moon",
           "sun"
         ]
-      },
-      {
-        "locationAreaId": 1337,
-        "locationArea": "friend-safari-dark",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -133239,14 +132083,6 @@
           "alpha-sapphire",
           "omega-ruby"
         ]
-      },
-      {
-        "locationAreaId": 1327,
-        "locationArea": "friend-safari-grass",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -133412,14 +132248,6 @@
       {
         "locationAreaId": 760,
         "locationArea": "azure-bay-area",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1332,
-        "locationArea": "friend-safari-rock",
         "versions": [
           "x",
           "y"
@@ -133960,14 +132788,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1331,
-        "locationArea": "friend-safari-psychic",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -134887,14 +133707,6 @@
         ]
       },
       {
-        "locationAreaId": 1328,
-        "locationArea": "friend-safari-poison",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1347,
         "locationArea": "unova-route-9-hidden-grotto",
         "versions": [
@@ -135335,14 +134147,6 @@
         ]
       },
       {
-        "locationAreaId": 1322,
-        "locationArea": "friend-safari-normal",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
         "locationAreaId": 1343,
         "locationArea": "unova-route-5-hidden-grotto",
         "versions": [
@@ -135770,14 +134574,6 @@
           "x",
           "y"
         ]
-      },
-      {
-        "locationAreaId": 1331,
-        "locationArea": "friend-safari-psychic",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -136181,14 +134977,6 @@
           "moon",
           "sun"
         ]
-      },
-      {
-        "locationAreaId": 1331,
-        "locationArea": "friend-safari-psychic",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -136504,14 +135292,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1326,
-        "locationArea": "friend-safari-flying",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -137376,14 +136156,6 @@
           "white",
           "white-2"
         ]
-      },
-      {
-        "locationAreaId": 1327,
-        "locationArea": "friend-safari-grass",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -137669,14 +136441,6 @@
         "versions": [
           "moon",
           "sun"
-        ]
-      },
-      {
-        "locationAreaId": 1329,
-        "locationArea": "friend-safari-electric",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -139096,16 +137860,7 @@
       "ultra-sun-ultra-moon",
       "x-y"
     ],
-    "locations": [
-      {
-        "locationAreaId": 1329,
-        "locationArea": "friend-safari-electric",
-        "versions": [
-          "x",
-          "y"
-        ]
-      }
-    ]
+    "locations": []
   },
   {
     "id": 597,
@@ -139237,14 +137992,6 @@
       {
         "locationAreaId": 738,
         "locationArea": "reflection-cave-unknown-area-305",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1338,
-        "locationArea": "friend-safari-steel",
         "versions": [
           "x",
           "y"
@@ -139613,14 +138360,6 @@
         "versions": [
           "black-2",
           "white-2"
-        ]
-      },
-      {
-        "locationAreaId": 1338,
-        "locationArea": "friend-safari-steel",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -140633,16 +139372,7 @@
       "ultra-sun-ultra-moon",
       "x-y"
     ],
-    "locations": [
-      {
-        "locationAreaId": 1336,
-        "locationArea": "friend-safari-ghost",
-        "versions": [
-          "x",
-          "y"
-        ]
-      }
-    ]
+    "locations": []
   },
   {
     "id": 609,
@@ -141017,14 +139747,6 @@
         "versions": [
           "black-2",
           "white-2"
-        ]
-      },
-      {
-        "locationAreaId": 1335,
-        "locationArea": "friend-safari-dragon",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -141451,14 +140173,6 @@
       {
         "locationAreaId": 746,
         "locationArea": "frost-cavern-unknown-area-317",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1333,
-        "locationArea": "friend-safari-ice",
         "versions": [
           "x",
           "y"
@@ -141923,14 +140637,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1329,
-        "locationArea": "friend-safari-electric",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -142222,14 +140928,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1324,
-        "locationArea": "friend-safari-fighting",
-        "versions": [
-          "x",
-          "y"
         ]
       },
       {
@@ -142526,14 +141224,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1335,
-        "locationArea": "friend-safari-dragon",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -142809,14 +141499,6 @@
           "black-2",
           "white-2"
         ]
-      },
-      {
-        "locationAreaId": 1336,
-        "locationArea": "friend-safari-ghost",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -142958,14 +141640,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1337,
-        "locationArea": "friend-safari-dark",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -143408,14 +142082,6 @@
           "alpha-sapphire",
           "omega-ruby"
         ]
-      },
-      {
-        "locationAreaId": 1326,
-        "locationArea": "friend-safari-flying",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -143753,14 +142419,6 @@
         "versions": [
           "alpha-sapphire",
           "omega-ruby"
-        ]
-      },
-      {
-        "locationAreaId": 1337,
-        "locationArea": "friend-safari-dark",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -144742,14 +143400,6 @@
         "versions": [
           "alpha-sapphire",
           "omega-ruby"
-        ]
-      },
-      {
-        "locationAreaId": 1323,
-        "locationArea": "friend-safari-fire",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -146005,16 +144655,7 @@
       "ultra-sun-ultra-moon",
       "x-y"
     ],
-    "locations": [
-      {
-        "locationAreaId": 1327,
-        "locationArea": "friend-safari-grass",
-        "versions": [
-          "x",
-          "y"
-        ]
-      }
-    ]
+    "locations": []
   },
   {
     "id": 652,
@@ -146312,16 +144953,7 @@
       "ultra-sun-ultra-moon",
       "x-y"
     ],
-    "locations": [
-      {
-        "locationAreaId": 1323,
-        "locationArea": "friend-safari-fire",
-        "versions": [
-          "x",
-          "y"
-        ]
-      }
-    ]
+    "locations": []
   },
   {
     "id": 655,
@@ -146618,16 +145250,7 @@
       "ultra-sun-ultra-moon",
       "x-y"
     ],
-    "locations": [
-      {
-        "locationAreaId": 1325,
-        "locationArea": "friend-safari-water",
-        "versions": [
-          "x",
-          "y"
-        ]
-      }
-    ]
+    "locations": []
   },
   {
     "id": 658,
@@ -146942,14 +145565,6 @@
           "x",
           "y"
         ]
-      },
-      {
-        "locationAreaId": 1330,
-        "locationArea": "friend-safari-ground",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -147242,22 +145857,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1323,
-        "locationArea": "friend-safari-fire",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1326,
-        "locationArea": "friend-safari-flying",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -149262,16 +147861,7 @@
       "ultra-sun-ultra-moon",
       "x-y"
     ],
-    "locations": [
-      {
-        "locationAreaId": 1334,
-        "locationArea": "friend-safari-bug",
-        "versions": [
-          "x",
-          "y"
-        ]
-      }
-    ]
+    "locations": []
   },
   {
     "id": 667,
@@ -149492,14 +148082,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1323,
-        "locationArea": "friend-safari-fire",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -150015,14 +148597,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1339,
-        "locationArea": "friend-safari-fairy",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -150361,16 +148935,7 @@
       "ultra-sun-ultra-moon",
       "x-y"
     ],
-    "locations": [
-      {
-        "locationAreaId": 1327,
-        "locationArea": "friend-safari-grass",
-        "versions": [
-          "x",
-          "y"
-        ]
-      }
-    ]
+    "locations": []
   },
   {
     "id": 674,
@@ -150506,14 +149071,6 @@
         "versions": [
           "moon",
           "sun"
-        ]
-      },
-      {
-        "locationAreaId": 1324,
-        "locationArea": "friend-safari-fighting",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -150850,14 +149407,6 @@
       {
         "locationAreaId": 717,
         "locationArea": "kalos-route-6-area",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1331,
-        "locationArea": "friend-safari-psychic",
         "versions": [
           "x",
           "y"
@@ -151354,14 +149903,6 @@
         "versions": [
           "y"
         ]
-      },
-      {
-        "locationAreaId": 1339,
-        "locationArea": "friend-safari-fairy",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -151527,14 +150068,6 @@
         "locationArea": "kalos-route-7-area",
         "versions": [
           "x"
-        ]
-      },
-      {
-        "locationAreaId": 1339,
-        "locationArea": "friend-safari-fairy",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -151756,14 +150289,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1337,
-        "locationArea": "friend-safari-dark",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -152124,14 +150649,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1332,
-        "locationArea": "friend-safari-rock",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -152680,14 +151197,6 @@
       {
         "locationAreaId": 720,
         "locationArea": "kalos-route-9-area",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1329,
-        "locationArea": "friend-safari-electric",
         "versions": [
           "x",
           "y"
@@ -153401,14 +151910,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1326,
-        "locationArea": "friend-safari-flying",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -153489,22 +151990,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1329,
-        "locationArea": "friend-safari-electric",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1339,
-        "locationArea": "friend-safari-fairy",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -154055,14 +152540,6 @@
           "ultra-moon",
           "ultra-sun"
         ]
-      },
-      {
-        "locationAreaId": 1335,
-        "locationArea": "friend-safari-dragon",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -154301,14 +152778,6 @@
           "moon",
           "sun"
         ]
-      },
-      {
-        "locationAreaId": 1338,
-        "locationArea": "friend-safari-steel",
-        "versions": [
-          "x",
-          "y"
-        ]
       }
     ]
   },
@@ -154431,14 +152900,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1336,
-        "locationArea": "friend-safari-ghost",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]
@@ -154721,14 +153182,6 @@
       {
         "locationAreaId": 727,
         "locationArea": "kalos-route-16-area",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1336,
-        "locationArea": "friend-safari-ghost",
         "versions": [
           "x",
           "y"
@@ -155018,14 +153471,6 @@
       {
         "locationAreaId": 746,
         "locationArea": "frost-cavern-unknown-area-317",
-        "versions": [
-          "x",
-          "y"
-        ]
-      },
-      {
-        "locationAreaId": 1333,
-        "locationArea": "friend-safari-ice",
         "versions": [
           "x",
           "y"
@@ -155320,14 +153765,6 @@
         "versions": [
           "ultra-moon",
           "ultra-sun"
-        ]
-      },
-      {
-        "locationAreaId": 1335,
-        "locationArea": "friend-safari-dragon",
-        "versions": [
-          "x",
-          "y"
         ]
       }
     ]

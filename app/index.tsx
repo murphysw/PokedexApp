@@ -13,7 +13,15 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import pokemonData from '../assets/data/pokemon.json';
-import { GAMES, GAME_IDS, getRegionalDexKeys, type GameId } from '../constants/games';
+import {
+	GAMES,
+	GAME_IDS,
+	formatLocalDexNumber,
+	getLocalDexPrefix,
+	getPrimaryRegionalDexEntry,
+	getRegionalDexKeys,
+	type GameId,
+} from '../constants/games';
 import { useAppContext, type StatusFilter } from '../context/AppContext';
 import { GamePickerModal } from '../src/components/game-picker-modal';
 import { MaxContentWidth, Spacing } from '../src/constants/theme';
@@ -81,21 +89,17 @@ export default function PokedexListScreen() {
 			return POKEMON_RECORDS;
 		}
 		
-		// Fast filter: check if any regional key exists
-		const filtered = POKEMON_RECORDS.filter((p) =>
-			regionalKeys.some((k) => p.localDexNumbers[k] !== undefined)
-		);
-
-		// Pre-fetch primary regional dex number for fast sorting
-		return filtered.map((p) => {
-			const primaryKey = regionalKeys.find((k) => p.localDexNumbers[k] !== undefined);
-			return {
-			record: p,
-			sortNum: primaryKey ? p.localDexNumbers[primaryKey] : p.nationalNo,
-			};
-		})
-		.sort((a, b) => a.sortNum - b.sortNum)
-		.map((item) => item.record);
+		// Group by regionalKeys order (e.g. Kalos Central -> Coastal -> Mountain), then local dex number
+		return POKEMON_RECORDS
+			.map((p) => {
+				const entry = getPrimaryRegionalDexEntry(p.localDexNumbers, regionalKeys);
+				return entry
+					? { record: p, zoneIndex: entry.zoneIndex, sortNum: entry.number }
+					: null;
+			})
+			.filter((item): item is { record: PokemonRecord; zoneIndex: number; sortNum: number } => item !== null)
+			.sort((a, b) => a.zoneIndex - b.zoneIndex || a.sortNum - b.sortNum)
+			.map((item) => item.record);
 	}, [mode, regionalKeys]);
 	
 	// const roster = useMemo(() => {
@@ -128,25 +132,40 @@ export default function PokedexListScreen() {
 	const visibleRecords = useMemo(() => {
 		const normalizedQuery = query.trim().toLowerCase();
 		if (!normalizedQuery) return statusFilteredRecords;
-		const numericQuery = normalizedQuery.replace(/^#/, '');
-		if (/^\d+$/.test(numericQuery)) {
+		const strippedQuery = normalizedQuery.replace(/^#/, '');
+		if (mode === 'local') {
+			const prefixedMatch = strippedQuery.match(/^(ce|co|m)[-\s]?(\d+)$/);
+			if (prefixedMatch) {
+				const [, prefixToken, digits] = prefixedMatch;
+				const targetKey = regionalKeys.find((key) => getLocalDexPrefix(key)?.toLowerCase() === prefixToken);
+				if (targetKey) {
+					const targetNum = Number(digits);
+					const exact = statusFilteredRecords.filter((pokemon) => pokemon.localDexNumbers[targetKey] === targetNum);
+					if (exact.length) return exact;
+					return statusFilteredRecords.filter((pokemon) => {
+						const num = pokemon.localDexNumbers[targetKey];
+						return num !== undefined && (String(num).startsWith(digits) || String(num).padStart(3, '0').startsWith(digits));
+					});
+				}
+			}
+		}
+		if (/^\d+$/.test(strippedQuery)) {
+			const queryNumber = Number(strippedQuery);
 			if (mode === 'local') {
-				const localNumber = (pokemon: PokemonRecord) => regionalKeys
-					.map((key) => pokemon.localDexNumbers[key])
-					.find((value) => value !== undefined);
-				const exactLocal = statusFilteredRecords.filter((pokemon) => String(localNumber(pokemon)) === numericQuery);
+				const localNumber = (pokemon: PokemonRecord) => getPrimaryRegionalDexEntry(pokemon.localDexNumbers, regionalKeys)?.number;
+				const exactLocal = statusFilteredRecords.filter((pokemon) => localNumber(pokemon) === queryNumber);
 				if (exactLocal.length) return exactLocal;
-				const exactNational = statusFilteredRecords.filter((pokemon) => String(pokemon.nationalNo) === numericQuery);
+				const exactNational = statusFilteredRecords.filter((pokemon) => pokemon.nationalNo === queryNumber);
 				if (exactNational.length) return exactNational;
 				return statusFilteredRecords.filter((pokemon) => {
 					const number = localNumber(pokemon);
-					return number !== undefined && String(number).startsWith(numericQuery);
+					return number !== undefined && (String(number).startsWith(strippedQuery) || String(number).padStart(3, '0').startsWith(strippedQuery));
 				});
 			}
-			const exactNational = statusFilteredRecords.filter((pokemon) => String(pokemon.nationalNo) === numericQuery);
+			const exactNational = statusFilteredRecords.filter((pokemon) => pokemon.nationalNo === queryNumber);
 			return exactNational.length
 				? exactNational
-				: statusFilteredRecords.filter((pokemon) => String(pokemon.nationalNo).startsWith(numericQuery));
+				: statusFilteredRecords.filter((pokemon) => String(pokemon.nationalNo).startsWith(strippedQuery) || String(pokemon.nationalNo).padStart(3, '0').startsWith(strippedQuery));
 		}
 		return statusFilteredRecords
 			.filter((pokemon) => pokemon.name.includes(normalizedQuery))
@@ -242,8 +261,9 @@ export default function PokedexListScreen() {
 		const isCaught = Boolean(caughtMap[key]);
 		const isLivingDex = Boolean(livingDexMap[String(item.id)]);
 		const isFavorite = Boolean(favoritesMap[game.versionGroupEngineKey]?.includes(item.id));
-		const localDexKey = regionalKeys.find((dexKey) => item.localDexNumbers[dexKey] !== undefined);
-		const localDexNumber = localDexKey ? item.localDexNumbers[localDexKey] : item.nationalNo;
+		const localDexEntry = getPrimaryRegionalDexEntry(item.localDexNumbers, regionalKeys);
+		const localDexKey = localDexEntry?.key;
+		const localDexNumber = localDexEntry ? localDexEntry.number : item.nationalNo;
 		const isExclusive = mode === 'local' && game.exclusivePokemonIds.includes(item.id);
 		const sprite = SPRITE_BY_ID.get(item.id);
 
@@ -280,7 +300,7 @@ export default function PokedexListScreen() {
 						<Text style={[styles.dexNumber, { color: theme.textSecondary }]}>
 							{mode === 'national' || !localDexKey
 								? `National #${String(item.nationalNo).padStart(3, '0')}`
-								: `${titleCase(localDexKey)} #${String(localDexNumber).padStart(3, '0')}`}
+								: `${titleCase(localDexKey)} #${formatLocalDexNumber(localDexKey, localDexNumber)}`}
 						</Text>
 						<View style={styles.typeList}>
 							{item.types.map((type) => <Text key={type} style={[styles.typeText, { color: theme.textSecondary }]}>{titleCase(type)}</Text>)}

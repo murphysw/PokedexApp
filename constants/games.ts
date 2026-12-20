@@ -348,6 +348,12 @@ export const GAMES: Record<GameId, GameMetadata> = {
 
 const REGIONAL_DEX_KEYS_CACHE = new Map<GameMetadata, readonly RegionalDexKey[]>();
 
+const LOCAL_DEX_PREFIXES: Partial<Record<RegionalDexKey, string>> = {
+	'kalos-central': 'Ce',
+	'kalos-coastal': 'Co',
+	'kalos-mountain': 'M',
+};
+
 export function getRegionalDexKeys(game: GameMetadata): readonly RegionalDexKey[] {
 	let keys = REGIONAL_DEX_KEYS_CACHE.get(game);
 	if (!keys) {
@@ -355,4 +361,28 @@ export function getRegionalDexKeys(game: GameMetadata): readonly RegionalDexKey[
 		REGIONAL_DEX_KEYS_CACHE.set(game, keys);
 	}
 	return keys;
+}
+
+export function getLocalDexPrefix(dexKey: string): string | undefined {
+	return LOCAL_DEX_PREFIXES[dexKey as RegionalDexKey];
+}
+
+export function formatLocalDexNumber(dexKey: string, dexNumber: number): string {
+	const padded = String(dexNumber).padStart(3, '0');
+	const prefix = getLocalDexPrefix(dexKey);
+	return prefix ? `${prefix}-${padded}` : padded;
+}
+
+export function getPrimaryRegionalDexEntry(
+	localDexNumbers: Record<string, number>,
+	regionalKeys: readonly RegionalDexKey[],
+): { key: RegionalDexKey; number: number; zoneIndex: number } | undefined {
+	for (let i = 0; i < regionalKeys.length; i++) {
+		const key = regionalKeys[i];
+		const number = localDexNumbers[key];
+		if (number !== undefined) {
+			return { key, number, zoneIndex: i };
+		}
+	}
+	return undefined;
 }
